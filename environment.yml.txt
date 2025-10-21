@@ -1,0 +1,8 @@
+name: ngsolve-env      # Name of your environment
+channels:
+  - conda-forge        # Use conda-forge channel for NGSolve
+dependencies:
+  - python=3.10        # Python version
+  - ngsolve=6.2        # Specific NGSolve version
+  - jupyterlab         # Optional: Jupyter interface
+  - matplotlib         # Optional: plotting library
